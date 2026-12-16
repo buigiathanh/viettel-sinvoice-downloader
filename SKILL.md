@@ -8,7 +8,7 @@ compatibility: Cần gọi được https://vinvoice.viettel.vn hoặc https://v
 metadata:
   author: buigiathanh
   version: "1.0.0"
-  homepage: https://github.com/buigiathanh/viettel-sinvoice-downloader
+  homepage: https://hddt.dev
 ---
 
 # Tải PDF hoá đơn Viettel
